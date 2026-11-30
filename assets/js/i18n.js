@@ -162,7 +162,7 @@ window.I18N = {
     'field.f': 'Une soirée sous la pluie, Paris',
     'field.g': 'Sur le stand Recherche &amp; Développement, Centre d’Innovation et d’Entrepreneuriat de l’UIR',
     'field.l': 'Pause café',
-    'field.m': 'Sortie VTT dans la forêt de pins',
+    'field.m': 'Sortie VTT de 72 km, forêt de la Maâmora',
     'field.k': 'L’UIR classée 72e au THE Arab University Rankings 2027, lors du THE Arab Universities Summit, Ben Guerir',
     'field.j': 'Bootcamp des enfants parlementaires avec l’Observatoire National des Droits de l’Enfant, UIR',
 
@@ -331,7 +331,7 @@ window.I18N = {
     'field.f': 'أمسية ممطرة في باريس',
     'field.g': 'في جناح البحث والتطوير، مركز الابتكار وريادة الأعمال بالجامعة الدولية للرباط',
     'field.l': 'استراحة قهوة',
-    'field.m': 'جولة بالدراجة الجبلية في غابة الصنوبر',
+    'field.m': 'جولة بالدراجة الجبلية لمسافة 72 كلم، غابة المعمورة',
     'field.k': 'الجامعة الدولية للرباط في المرتبة 72 في تصنيف THE للجامعات العربية 2027، خلال قمة THE للجامعات العربية، بن جرير',
     'field.j': 'معسكر الأطفال البرلمانيين مع المرصد الوطني لحقوق الطفل، الجامعة الدولية للرباط',
 
