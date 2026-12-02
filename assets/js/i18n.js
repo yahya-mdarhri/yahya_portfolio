@@ -169,7 +169,7 @@ window.I18N = {
     'oud.label': '07 / TEMPS LIBRE',
     'oud.name': 'LOISIRS',
     'oud.alt': 'Yahya apprend à jouer « Nassam Alayna El Hawa » de Fairouz au oud',
-    'oud.note': '<em>Nassam Alayna El Hawa</em> de Fairouz, jouée en débutant sur un oud fabriqué par Abdelkader Chibani, le meilleur luthier de Rabat, à l’Océan.',
+    'oud.note': '<em>Nassam Alayna El Hawa</em> de Fairouz, jouée en débutant.',
     'oud.quote': 'En dehors du travail, j’apprends à jouer du oud. <span class="accent">C’est comme ça que je décroche.</span>',
 
     'contact.label': '09 / SE CONNECTER',
@@ -338,7 +338,7 @@ window.I18N = {
     'oud.label': '07 / وقت الفراغ',
     'oud.name': 'هواياتي',
     'oud.alt': 'يحيى يتعلّم عزف «نسّم علينا الهوى» لفيروز على العود',
-    'oud.note': '<em>«نسّم علينا الهوى»</em> لفيروز، أعزفها كمبتدئ على عود صنعه عبد القادر الشيباني، أفضل صانع أعواد في الرباط، بحيّ المحيط.',
+    'oud.note': '<em>«نسّم علينا الهوى»</em> لفيروز، أعزفها كمبتدئ.',
     'oud.quote': 'خارج العمل، أتعلّم العزف على العود. <span class="accent">هكذا أرتاح وأفصل عن كل شيء.</span>',
 
     'contact.label': '09 / التواصل',
